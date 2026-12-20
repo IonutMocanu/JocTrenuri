@@ -136,3 +136,8 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Teste dotnet pentru logica Core (rulate de agenti in cloud)
+!tests/**/*.csproj
+tests/**/bin/
+tests/**/obj/
