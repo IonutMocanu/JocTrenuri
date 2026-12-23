@@ -1,0 +1,10 @@
+{
+  "name": "Linie de test",
+  "segments": [
+    { "lengthMeters": 800, "speedLimitKmh": 100, "type": "straight", "gradePercent": 0 },
+    { "lengthMeters": 400, "speedLimitKmh": 60,  "type": "curve",    "gradePercent": 0 },
+    { "lengthMeters": 600, "speedLimitKmh": 90,  "type": "straight", "gradePercent": 1.5 },
+    { "lengthMeters": 350, "speedLimitKmh": 50,  "type": "curve",    "gradePercent": 0 },
+    { "lengthMeters": 850, "speedLimitKmh": 100, "type": "straight", "gradePercent": 0 }
+  ]
+}
